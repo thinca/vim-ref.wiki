@@ -8,6 +8,7 @@
 名前        作者          URL                                            説明
 ==========  ============  =============================================  ======
 ref-jquery  soh335        https://github.com/soh335/vim-ref-jquery       JavaScript のライブラリ jQuery 用のソース
+ref-pman    soh335        https://github.com/soh335/vim-ref-pman         PHP のリファレンスツール pman 用のソース
 ref-hoogle  ujihisa       https://github.com/ujihisa/ref-hoogle          Haskell のリファレンスを参照するツール hoogle のためのソース
 ==========  ============  =============================================  ======
 
