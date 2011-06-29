@@ -12,4 +12,4 @@ ref-pman    soh335        https://github.com/soh335/vim-ref-pman         PHP の
 ref-hoogle  ujihisa       https://github.com/ujihisa/ref-hoogle          Haskell のリファレンスを参照するツール hoogle のためのソース
 ==========  ============  =============================================  ======
 
-他に知っている方がいましたら勝手に追加してくださって構いません。
+他に知っている方がいましたら是非追加してください。
