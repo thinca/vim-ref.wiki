@@ -10,5 +10,5 @@ Source						                    | Description
 [yuku-t/vim-ref-ri](https://github.com/yuku-t/vim-ref-ri)	    | A source for ri that is Ruby API reference tool
 
 
-Please add sources to this list if you know other sources.
+Please add sources to this list if you know other sources.  
 他に知っている方がいましたら是非追加してください。
