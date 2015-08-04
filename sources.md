@@ -29,5 +29,6 @@ Source	       							       	| Description
 [lp:~hikaruworld/+junk/vim-ref-node](https://code.launchpad.net/~hikaruworld/+junk/vim-ref-node) | A source for node documentation
 
 
-Please add sources to this list if you know other sources.  
+Please add sources to this list if you know other sources.
+
 他に知っている方がいましたら是非追加してください。
