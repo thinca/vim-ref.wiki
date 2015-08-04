@@ -15,6 +15,7 @@ ref-cpan        mojako        https://github.com/mojako/ref-sources.vim      `CP
 ref-jquery      mojako        https://github.com/mojako/ref-sources.vim      `jQAPI <http://jqapi.com/>`_ 用のソース
 ref-kotobank    mojako        https://github.com/mojako/ref-sources.vim      `コトバンク <http://kotobank.jp/>`_ 用のソース
 ref-kotobankej  mojako        https://github.com/mojako/ref-sources.vim      `コトバンク 英和・和英検索 <http://kotobank.jp/>`_ 用のソース
+vim-ref-ri      yuku-t        https://github.com/yuku-t/vim-ref-ri            Ruby のドキュメントを参照するツール ri のためのソース
 ==============  ============  =============================================  ======
 
 他に知っている方がいましたら是非追加してください。
