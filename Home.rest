@@ -1,3 +1,0 @@
-Welcome to the vim-ref wiki!
-
-[[標準添付以外のソース|sources]]
