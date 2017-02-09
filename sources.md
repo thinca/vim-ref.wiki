@@ -27,7 +27,9 @@ Source	       							       	| Description
 [lp:~hikaruworld/+junk/vim-ref-jscore](https://code.launchpad.net/~hikaruworld/+junk/vim-ref-jscore) | A source for JavaScript Core documentation
 [lp:~hikaruworld/+junk/vim-ref-jsdom](https://code.launchpad.net/~hikaruworld/+junk/vim-ref-jsdom) | A source for JavaScript DOM documentation
 [lp:~hikaruworld/+junk/vim-ref-node](https://code.launchpad.net/~hikaruworld/+junk/vim-ref-node) | A source for node documentation
+[lp:~hikaruworld/+junk/vim-ref-node](https://code.launchpad.net/~hikaruworld/+junk/vim-ref-node) | A source for node documentation
+[ujihisa/neoclojure.vim](https://github.com/ujihisa/neoclojure.vim) | A source for Clojure
 
 
-Please add sources to this list if you know other sources.  
+Please add sources to this list if you know other sources.
 他に知っている方がいましたら是非追加してください。
