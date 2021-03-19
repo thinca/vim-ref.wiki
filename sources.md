@@ -29,6 +29,7 @@ Source	       							       	| Description
 [lp:~hikaruworld/+junk/vim-ref-node](https://code.launchpad.net/~hikaruworld/+junk/vim-ref-node) | A source for node documentation
 [lp:~hikaruworld/+junk/vim-ref-node](https://code.launchpad.net/~hikaruworld/+junk/vim-ref-node) | A source for node documentation
 [ujihisa/neoclojure.vim](https://github.com/ujihisa/neoclojure.vim) | A source for Clojure
+[obcat/vim-ref-godoc](https://github.com/obcat/vim-ref-godoc) | A source for go doc
 
 
 Please add sources to this list if you know other sources.
